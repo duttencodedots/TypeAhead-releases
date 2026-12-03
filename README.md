@@ -4,6 +4,8 @@ Downloads for **TypeBlink** (called TypeAhead before 0.5.0), inline AI autocompl
 field, running entirely on your own computer. For macOS, Windows and Ubuntu. By Dutt Mistry and
 Rohan Bhoi.
 
+**Website:** [typeblink.site](https://typeblink.site/) · features, how it works, comparisons and help.
+
 | System | Download |
 |---|---|
 | macOS 14 or newer, Apple silicon | [TypeBlink.dmg](https://github.com/duttencodedots/TypeAhead-releases/releases/latest/download/TypeBlink.dmg) |
